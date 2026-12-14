@@ -1,9 +1,9 @@
-/* Tour DAGMA — service worker v7 (versão 2.2.2)
+/* Tour DAGMA — service worker v8 (versão 2.2.3)
    - Só limpa caches DESTE app (prefixo tour-dagma-): não apaga o offline do outro app no mesmo endereço.
    - Página: tenta a internet por até 3,5 s; se não responder, abre a cópia guardada (sinal fraco no campo).
      A versão nova continua baixando e fica guardada para a próxima abertura. */
 var PFX = "tour-dagma-";
-var CACHE = PFX + "v7";
+var CACHE = PFX + "v8";
 var SHELL = ["./", "./index.html", "./manifest.webmanifest"];
 var ESPERA_REDE = 3500;
 
